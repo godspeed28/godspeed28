@@ -24,7 +24,7 @@
   <tr>
     <td width="50%" align="center" valign="middle">
       <a href="https://spotify-widget-tau-one.vercel.app/track">
-        <img src="https://spotify-widget-tau-one.vercel.app/now-playing?lyrics=on" width="100%" />
+        <img src="https://spotify-widget-tau-one.vercel.app/now-playing" width="100%" />
       </a>
     </td>
     <td width="50%" align="center" valign="middle">
