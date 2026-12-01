@@ -41,10 +41,10 @@
 <!-- <hr> -->
 
 <!-- START_QUOTE -->
-> The most effective way to do it, is to do it.
-> — *Amelia Earhart*
+> Short cuts make long delays.
+> — *J.R.R. Tolkien*
 
-_Last updated: Mon Nov 30 08:59:19 UTC 2026_
+_Last updated: Tue Dec  1 12:23:47 UTC 2026_
 <!-- END_QUOTE -->
 
 <!-- <hr> -->
