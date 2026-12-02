@@ -41,10 +41,10 @@
 <!-- <hr> -->
 
 <!-- START_QUOTE -->
-> Short cuts make long delays.
-> — *J.R.R. Tolkien*
+> The soul is neither born, and nor does it die.
+> — *Bhagavad Gita*
 
-_Last updated: Tue Dec  1 12:23:47 UTC 2026_
+_Last updated: Wed Dec  2 18:37:13 UTC 2026_
 <!-- END_QUOTE -->
 
 <!-- <hr> -->
