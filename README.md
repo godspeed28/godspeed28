@@ -41,10 +41,10 @@
 <!-- <hr> -->
 
 <!-- START_QUOTE -->
-> The soul is neither born, and nor does it die.
-> — *Bhagavad Gita*
+> Character is destiny.
+> — *Heraclitus*
 
-_Last updated: Wed Dec  2 18:37:13 UTC 2026_
+_Last updated: Thu Dec  3 22:21:22 UTC 2026_
 <!-- END_QUOTE -->
 
 <!-- <hr> -->
