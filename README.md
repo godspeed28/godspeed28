@@ -41,10 +41,10 @@
 <!-- <hr> -->
 
 <!-- START_QUOTE -->
-> Your worth consists in what you are and not in what you have.
-> — *Thomas Edison*
+> The greatest enemy of knowledge is not ignorance, it's the illusion of knowledge.
+> — *Stephen Hawking*
 
-_Last updated: Fri Dec  4 11:42:17 UTC 2026_
+_Last updated: Sat Dec  5 04:46:42 UTC 2026_
 <!-- END_QUOTE -->
 
 <!-- <hr> -->
