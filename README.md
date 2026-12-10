@@ -41,10 +41,10 @@
 <!-- <hr> -->
 
 <!-- START_QUOTE -->
-> What lies behind us and what lies before us are tiny matters compared to what lies within us.
-> — *Ralph Waldo Emerson*
+> Do you have the patience to wait until your mud settles and the water is clear?
+> — *Lao Tzu*
 
-_Last updated: Wed Dec  9 08:01:12 UTC 2026_
+_Last updated: Thu Dec 10 11:37:05 UTC 2026_
 <!-- END_QUOTE -->
 
 <!-- <hr> -->
