@@ -41,10 +41,10 @@
 <!-- <hr> -->
 
 <!-- START_QUOTE -->
-> Do you have the patience to wait until your mud settles and the water is clear?
-> — *Lao Tzu*
+> Sometimes, the only way to evolve is to open ourselves fully.
+> — *Kamal Ravikant*
 
-_Last updated: Thu Dec 10 11:37:05 UTC 2026_
+_Last updated: Fri Dec 11 12:22:00 UTC 2026_
 <!-- END_QUOTE -->
 
 <!-- <hr> -->
