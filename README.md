@@ -41,10 +41,10 @@
 <!-- <hr> -->
 
 <!-- START_QUOTE -->
-> Sometimes, the only way to evolve is to open ourselves fully.
-> — *Kamal Ravikant*
+> Your purpose will be clear only when you listen to your heart.
+> — *Lolly Daskal*
 
-_Last updated: Fri Dec 11 12:22:00 UTC 2026_
+_Last updated: Sat Dec 12 12:31:02 UTC 2026_
 <!-- END_QUOTE -->
 
 <!-- <hr> -->
