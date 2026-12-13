@@ -41,10 +41,10 @@
 <!-- <hr> -->
 
 <!-- START_QUOTE -->
-> Your purpose will be clear only when you listen to your heart.
-> — *Lolly Daskal*
+> Nothing we see or hear is perfect. But right there in the imperfection is perfect reality.
+> — *Shunryu Suzuki*
 
-_Last updated: Sat Dec 12 12:31:02 UTC 2026_
+_Last updated: Sun Dec 13 10:20:48 UTC 2026_
 <!-- END_QUOTE -->
 
 <!-- <hr> -->
