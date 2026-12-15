@@ -41,10 +41,10 @@
 <!-- <hr> -->
 
 <!-- START_QUOTE -->
-> Nothing we see or hear is perfect. But right there in the imperfection is perfect reality.
-> — *Shunryu Suzuki*
+> To be heroic is to be courageous enough to die for something; to be inspirational is to be crazy enough to live a little.
+> — *Criss Jami*
 
-_Last updated: Sun Dec 13 10:20:48 UTC 2026_
+_Last updated: Tue Dec 15 17:05:42 UTC 2026_
 <!-- END_QUOTE -->
 
 <!-- <hr> -->
