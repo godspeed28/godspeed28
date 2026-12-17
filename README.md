@@ -41,10 +41,10 @@
 <!-- <hr> -->
 
 <!-- START_QUOTE -->
-> The successful warrior is the average man, with laser-like focus.
-> — *Bruce Lee*
+> It is not the knowing that is difficult, but the doing.
+> — *Chinese Proverb*
 
-_Last updated: Wed Dec 16 10:20:43 UTC 2026_
+_Last updated: Thu Dec 17 03:34:49 UTC 2026_
 <!-- END_QUOTE -->
 
 <!-- <hr> -->
