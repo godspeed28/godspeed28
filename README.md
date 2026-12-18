@@ -41,10 +41,10 @@
 <!-- <hr> -->
 
 <!-- START_QUOTE -->
-> It is not the knowing that is difficult, but the doing.
-> — *Chinese Proverb*
+> Life and death are of supreme importance. Time swiftly passes by and opportunity is lost.
+> — *Dogen*
 
-_Last updated: Thu Dec 17 03:34:49 UTC 2026_
+_Last updated: Fri Dec 18 02:48:56 UTC 2026_
 <!-- END_QUOTE -->
 
 <!-- <hr> -->
