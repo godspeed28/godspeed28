@@ -41,10 +41,10 @@
 <!-- <hr> -->
 
 <!-- START_QUOTE -->
-> Life and death are of supreme importance. Time swiftly passes by and opportunity is lost.
-> — *Dogen*
+> We can't help everyone, but everyone can help someone.
+> — *Ronald Reagan*
 
-_Last updated: Fri Dec 18 02:48:56 UTC 2026_
+_Last updated: Sat Dec 19 02:45:57 UTC 2026_
 <!-- END_QUOTE -->
 
 <!-- <hr> -->
