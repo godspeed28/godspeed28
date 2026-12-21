@@ -41,10 +41,10 @@
 <!-- <hr> -->
 
 <!-- START_QUOTE -->
-> Being a good example is the best form of service.
-> — *Sathya Sai Baba*
+> Here and now...breathe and relax...in battle and in life.
+> — *Dan Millman*
 
-_Last updated: Sun Dec 20 02:27:22 UTC 2026_
+_Last updated: Mon Dec 21 02:45:52 UTC 2026_
 <!-- END_QUOTE -->
 
 <!-- <hr> -->
