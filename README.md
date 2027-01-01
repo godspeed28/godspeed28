@@ -41,10 +41,10 @@
 <!-- <hr> -->
 
 <!-- START_QUOTE -->
-> Sometimes your joy is the source of your smile, but sometimes your smile can be the source of your joy.
-> — *Thich Nhat Hanh*
+> A good character is the best tombstone. Carve your name on hearts, not on marble.
+> — *Charles Spurgeon*
 
-_Last updated: Thu Dec 31 03:56:02 UTC 2026_
+_Last updated: Fri Jan  1 04:08:36 UTC 2027_
 <!-- END_QUOTE -->
 
 <!-- <hr> -->
