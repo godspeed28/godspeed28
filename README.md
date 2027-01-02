@@ -41,10 +41,10 @@
 <!-- <hr> -->
 
 <!-- START_QUOTE -->
-> A good character is the best tombstone. Carve your name on hearts, not on marble.
-> — *Charles Spurgeon*
+> A leader is one who knows the way, goes the way, and shows the way.
+> — *Unknown*
 
-_Last updated: Fri Jan  1 04:08:36 UTC 2027_
+_Last updated: Sat Jan  2 03:45:02 UTC 2027_
 <!-- END_QUOTE -->
 
 <!-- <hr> -->
